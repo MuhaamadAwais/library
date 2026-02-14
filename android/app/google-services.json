@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "314510945130",
+    "project_id": "librarystore-d92f7",
+    "storage_bucket": "librarystore-d92f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314510945130:android:5d4b9c25cae3112a821313",
+        "android_client_info": {
+          "package_name": "com.example.librarystore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTw1inR1HDB_LbKj6w82LDdpXJsAukwLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
